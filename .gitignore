@@ -1,0 +1,9 @@
+# Earlier design iterations — kept locally for comparison, not published.
+# (They reference ./img and ./media, so they only render from this folder.)
+v1-brass.html
+v2-architectural.html
+
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
