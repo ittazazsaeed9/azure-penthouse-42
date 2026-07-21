@@ -3,6 +3,12 @@
 Single-file scroll-scrubbed landing page. No build step, no frameworks —
 all CSS and JS are inline in `index.html`.
 
+**Live:** https://ittazazsaeed9.github.io/azure-penthouse-42/
+
+GitHub Pages serves `206 Partial Content` for byte-range requests, which is
+what the scrub needs — verified against the deployed video. Locally you still
+need `serve.py`, because `python -m http.server` does not.
+
 ## The idea
 
 **Minimal, cool, premium.** No accent colour anywhere — the palette is one cool
@@ -57,7 +63,7 @@ GitHub Pages, Netlify).
 ```
 index.html            the whole page — inline CSS + JS
 serve.py              static server with Range support
-media/scrub.mp4       1280w · 30fps · 900 frames · all-keyframe · 42 MB
+media/scrub.mp4       1280w · 24fps · 720 frames · all-keyframe · 20 MB
 media/scrub-mobile.mp4 720w · 24fps · 720 frames · all-keyframe · 7.4 MB
 img/panel-1..6.webp   gallery slider panels, 1000x1500 (2:3)
 img/poster.webp/.jpg  hero poster + closing-band background
